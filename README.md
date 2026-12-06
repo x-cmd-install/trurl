@@ -14,14 +14,14 @@ x install trurl
 
 ## Code insight
 
-Total: **7,257** lines of code across **8** files in the top 5 languages.
+Total: **7,124** lines of code across **8** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 3,561 | 0 | 0 | 3 |
+| Json | 3,417 | 0 | 0 | 3 |
 | C | 1,861 | 129 | 156 | 1 |
 | Perl | 1,117 | 145 | 111 | 2 |
-| Python | 210 | 43 | 46 | 1 |
+| Python | 221 | 43 | 48 | 1 |
 | VisualStudioProject | 181 | 0 | 0 | 1 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **7,257** lines of code across **8** files in the top 5 languages.
 ## Release
 
 - **Latest**: `trurl-0.16.1` (2025-05-12)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-05
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 3,378 · **Forks**: 120 · **Open issues**: 104 · **Contributors**: 39
+- **Stars**: 3,378 · **Forks**: 121 · **Open issues**: 104 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 220 · **Open PRs**: 3 · **Closed issues**: 100 · **Open issues**: 4 · **Commits**: 450
+- **Releases**: 17 · **Merged PRs**: 221 · **Open PRs**: 3 · **Closed issues**: 102 · **Open issues**: 2 · **Commits**: 451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 0 | 0 | 1 | 5 |
-| last60d | 2026-10-06 | 0 | 3 | 1 | 1 | 1 | 7 |
-| 90d | 2026-09-06 | 0 | 3 | 1 | 1 | 1 | 8 |
-| last180d | 2026-06-08 | 0 | 5 | 1 | 1 | 2 | 16 |
-| 360d | 2025-12-10 | 0 | 21 | 3 | 3 | 3 | 40 |
-| last720d | 2024-12-15 | 1 | 45 | 3 | 8 | 4 | 81 |
+| 30d | 2026-11-06 | 0 | 2 | 1 | 1 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 4 | 2 | 2 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 4 | 2 | 2 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 6 | 2 | 2 | 1 | 0 |
+| 360d | 2025-12-11 | 0 | 22 | 3 | 5 | 1 | 0 |
+| last720d | 2024-12-16 | 1 | 46 | 3 | 10 | 2 | 82 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for trurl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:57:37Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:41:22Z._
