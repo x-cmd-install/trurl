@@ -38,7 +38,7 @@ Total: **9,371** lines of code across **8** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,389 · **Forks**: 122 · **Open issues**: 105 · **Contributors**: 41
+- **Stars**: 3,390 · **Forks**: 122 · **Open issues**: 105 · **Contributors**: 41
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **9,371** lines of code across **8** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 5 | 0 | 1 | 0 | 15 |
-| last60d | 2026-10-26 | 1 | 8 | 0 | 3 | 0 | 22 |
-| 90d | 2026-09-26 | 1 | 8 | 1 | 3 | 0 | 23 |
-| last180d | 2026-06-28 | 1 | 10 | 1 | 4 | 0 | 31 |
-| 360d | 2025-12-30 | 1 | 25 | 2 | 7 | 0 | 54 |
-| last720d | 2025-01-04 | 2 | 50 | 2 | 12 | 1 | 96 |
+| 30d | 2026-11-26 | 1 | 5 | 0 | 1 | 0 | 15 |
+| last60d | 2026-10-27 | 1 | 8 | 0 | 3 | 0 | 22 |
+| 90d | 2026-09-27 | 1 | 8 | 1 | 3 | 0 | 23 |
+| last180d | 2026-06-29 | 1 | 10 | 1 | 3 | 0 | 31 |
+| 360d | 2025-12-31 | 1 | 25 | 2 | 7 | 0 | 54 |
+| last720d | 2025-01-05 | 2 | 50 | 2 | 12 | 1 | 95 |
 
 ## Release assets
 
@@ -61,6 +61,25 @@ Total: **9,371** lines of code across **8** files in the top 5 languages.
 |-------|-----:|--------|
 | [trurl-0.16.2.tar.gz](https://github.com/curl/trurl/releases/download/trurl-0.16.2/trurl-0.16.2.tar.gz) | 74.0 KiB | `native/unknown` |
 | [trurl-0.16.2.tar.gz.asc](https://github.com/curl/trurl/releases/download/trurl-0.16.2/trurl-0.16.2.tar.gz.asc) | 488 B | `other` |
+
+## Distribution status
+
+Reported by **78** distros on [repology.org](https://repology.org/project/trurl). **9** are ✅ on the latest upstream release, **61** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.16.1` | ⚠️ outdated |
+| Debian 14 | `0.16.1` | ⚠️ outdated |
+| Debian 13 | `0.16.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.16.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.9` | ⚠️ outdated |
+| Arch | `0.16.2` | ✅ latest |
+| Homebrew | `0.16.2` | ✅ latest |
+| Fedora rawhide | `0.16.1` | ⚠️ outdated |
+| Nix unstable | `0.16.1` | ⚠️ outdated |
+| Void | `0.16.1` | ⚠️ outdated |
+| Alpine edge | `0.16.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `0.16.2` | ✅ latest |
 
 ## Improve this data
 
@@ -71,4 +90,4 @@ Install metadata for trurl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:27:00Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:45:12Z._
