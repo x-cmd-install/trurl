@@ -38,7 +38,7 @@ Total: **9,418** lines of code across **8** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,390 · **Forks**: 122 · **Open issues**: 105 · **Contributors**: 41
+- **Stars**: 3,390 · **Forks**: 123 · **Open issues**: 105 · **Contributors**: 41
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **9,418** lines of code across **8** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 5 | 0 | 1 | 0 | 16 |
-| last60d | 2026-10-31 | 1 | 6 | 0 | 3 | 0 | 21 |
-| 90d | 2026-10-01 | 1 | 8 | 1 | 3 | 0 | 23 |
-| last180d | 2026-07-03 | 1 | 9 | 1 | 3 | 0 | 31 |
-| 360d | 2026-01-04 | 1 | 25 | 2 | 7 | 0 | 53 |
-| last720d | 2025-01-09 | 2 | 50 | 2 | 12 | 1 | 96 |
+| 30d | 2026-12-01 | 1 | 5 | 0 | 1 | 0 | 16 |
+| last60d | 2026-11-01 | 1 | 6 | 0 | 3 | 0 | 21 |
+| 90d | 2026-10-02 | 1 | 8 | 1 | 3 | 0 | 23 |
+| last180d | 2026-07-04 | 1 | 9 | 1 | 3 | 0 | 31 |
+| 360d | 2026-01-05 | 1 | 25 | 2 | 7 | 0 | 53 |
+| last720d | 2025-01-10 | 2 | 50 | 2 | 12 | 1 | 96 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for trurl lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:51Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:15:28Z._
