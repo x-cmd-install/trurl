@@ -1,163 +1,3 @@
-- repo: homebrew
-  srcname: trurl
-  visiblename: trurl
-  version: 0.16.2
-  origversion: null
-  status: newest
-  summary: Command-line tool for URL parsing and manipulation
-- repo: homebrew
-  srcname: trurl
-  visiblename: trurl
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Command-line tool for URL parsing and manipulation
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: trurl
-  binnames:
-    - trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: outdated
-  maintainers:
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: trurl
-  binnames:
-    - trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: outdated
-  maintainers:
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: trurl
-  binnames:
-    - trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: outdated
-  maintainers:
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - web
-- repo: raspbian_stable
-  subrepo: main
-  srcname: trurl
-  binnames:
-    - trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-1
-  status: outdated
-  maintainers:
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: trurl
-  binnames:
-    - trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-5
-  status: outdated
-  maintainers:
-    - team+curl@tracker.debian.org
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
-- repo: slackbuilds
-  srcname: network/trurl
-  visiblename: network/trurl
-  version: 0.16.2
-  origversion: null
-  status: newest
-  maintainers:
-    - urchlay@slackware.uk
-  categories:
-    - network
-- repo: alpine_3_19
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: "0.9"
-  origversion: 0.9-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_19
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: "0.9"
-  origversion: 0.9-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_20
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: "0.13"
-  origversion: 0.13-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_20
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: "0.13"
-  origversion: 0.13-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_21
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: "0.16"
-  origversion: 0.16-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
 - repo: alpine_3_21
   subrepo: community
   srcname: trurl
@@ -171,134 +11,15 @@
     - jakub@jirutka.cz
   licenses:
     - curl
-- repo: alpine_3_22
-  subrepo: community
+- repo: nix_stable_24_11
   srcname: trurl
-  binname: trurl
   visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r0
+  version: "0.16"
+  origversion: null
   status: outdated
-  summary: command line tool for URL parsing and manipulation
+  summary: Command line tool for URL parsing and manipulation
   maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_22
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_23
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r1
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_23
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r1
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_24
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r1
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_24
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r1
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_25
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r2
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_3_25
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r2
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_edge
-  subrepo: community
-  srcname: trurl
-  binname: trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r2
-  status: outdated
-  summary: command line tool for URL parsing and manipulation
-  maintainers:
-    - jakub@jirutka.cz
-  licenses:
-    - curl
-- repo: alpine_edge
-  subrepo: community
-  srcname: trurl
-  binname: trurl-doc
-  visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r2
-  status: outdated
-  summary: command line tool for URL parsing and manipulation (documentation)
-  maintainers:
-    - jakub@jirutka.cz
+    - christoph@c8h4.io
   licenses:
     - curl
 - repo: altsisyphus
@@ -317,6 +38,227 @@
     - curl
   categories:
     - Text tools
+- repo: alpine_3_19
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: "0.9"
+  origversion: 0.9-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_19
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: "0.9"
+  origversion: 0.9-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_20
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: "0.13"
+  origversion: 0.13-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_20
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: "0.13"
+  origversion: 0.13-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_21
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: "0.16"
+  origversion: 0.16-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: kali_rolling
+  subrepo: main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-5
+  status: outdated
+  maintainers:
+    - team+curl@tracker.debian.org
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: nix_stable_25_05
+  srcname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: null
+  status: outdated
+  summary: Command line tool for URL parsing and manipulation
+  maintainers:
+    - christoph@c8h4.io
+  licenses:
+    - curl
+- repo: alpine_3_22
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_22
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: 0.16.1
+  origversion: 0.16.1-r0
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_23
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-r1
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_23
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: 0.16.1
+  origversion: 0.16.1-r1
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_24
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-r1
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_24
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: 0.16.1
+  origversion: 0.16.1-r1
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_25
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-r2
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_3_25
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: 0.16.1
+  origversion: 0.16.1-r2
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_edge
+  subrepo: community
+  srcname: trurl
+  binname: trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-r2
+  status: outdated
+  summary: command line tool for URL parsing and manipulation
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
+- repo: alpine_edge
+  subrepo: community
+  srcname: trurl
+  binname: trurl-doc
+  visiblename: trurl-doc
+  version: 0.16.1
+  origversion: 0.16.1-r2
+  status: outdated
+  summary: command line tool for URL parsing and manipulation (documentation)
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - curl
 - repo: arch
   subrepo: extra
   srcname: trurl
@@ -345,9 +287,9 @@
   srcname: trurl
   binname: trurl
   visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
+  version: 0.16.2
+  origversion: 0.16.2-r0
+  status: newest
   summary: Command line tool for URL parsing and manipulation
   licenses:
     - curl
@@ -356,9 +298,9 @@
   srcname: trurl
   binname: trurl-doc
   visiblename: trurl-doc
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
+  version: 0.16.2
+  origversion: 0.16.2-r0
+  status: newest
   summary: Command line tool for URL parsing and manipulation (documentation)
   licenses:
     - curl
@@ -367,9 +309,9 @@
   srcname: trurl
   binname: trurl-man
   visiblename: trurl-man
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
+  version: 0.16.2
+  origversion: 0.16.2-r0
+  status: newest
   summary: Command line tool for URL parsing and manipulation (manual pages)
   licenses:
     - curl
@@ -650,21 +592,20 @@
   origversion: null
   status: outdated
   summary: Command line tool for URL parsing and manipulation
-- repo: kali_rolling
-  subrepo: main
+- repo: homebrew
   srcname: trurl
-  binnames:
-    - trurl
   visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1-5
-  status: outdated
-  maintainers:
-    - team+curl@tracker.debian.org
-    - abi@debian.org
-    - charlesmelara@riseup.net
-  categories:
-    - misc
+  version: 0.16.2
+  origversion: null
+  status: newest
+  summary: Command-line tool for URL parsing and manipulation
+- repo: homebrew
+  srcname: trurl
+  visiblename: trurl
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Command-line tool for URL parsing and manipulation
 - repo: liguros_stable
   srcname: net-misc/trurl
   visiblename: net-misc/trurl
@@ -775,28 +716,6 @@
     - christoph@c8h4.io
   licenses:
     - curl
-- repo: nix_stable_24_11
-  srcname: trurl
-  visiblename: trurl
-  version: "0.16"
-  origversion: null
-  status: outdated
-  summary: Command line tool for URL parsing and manipulation
-  maintainers:
-    - christoph@c8h4.io
-  licenses:
-    - curl
-- repo: nix_stable_25_05
-  srcname: trurl
-  visiblename: trurl
-  version: 0.16.1
-  origversion: null
-  status: outdated
-  summary: Command line tool for URL parsing and manipulation
-  maintainers:
-    - christoph@c8h4.io
-  licenses:
-    - curl
 - repo: nix_stable_25_11
   srcname: trurl
   visiblename: trurl
@@ -873,6 +792,87 @@
     - curl
   categories:
     - Productivity/Networking/Web/Utilities
+- repo: parrot
+  subrepo: parrot/main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: outdated
+  maintainers:
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: outdated
+  maintainers:
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: outdated
+  maintainers:
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - web
+- repo: raspbian_stable
+  subrepo: main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-1
+  status: outdated
+  maintainers:
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: trurl
+  binnames:
+    - trurl
+  visiblename: trurl
+  version: 0.16.1
+  origversion: 0.16.1-5
+  status: outdated
+  maintainers:
+    - team+curl@tracker.debian.org
+    - abi@debian.org
+    - charlesmelara@riseup.net
+  categories:
+    - misc
+- repo: slackbuilds
+  srcname: network/trurl
+  visiblename: network/trurl
+  version: 0.16.2
+  origversion: null
+  status: newest
+  maintainers:
+    - urchlay@slackware.uk
+  categories:
+    - network
 - repo: termux
   srcname: trurl
   binname: trurl
@@ -986,9 +986,9 @@
   srcname: trurl
   binname: trurl
   visiblename: trurl
-  version: 0.16.1
-  origversion: 0.16.1_1
-  status: outdated
+  version: 0.16.2
+  origversion: 0.16.2_1
+  status: newest
   summary: Command line tool for URL parsing and manipulation
   maintainers:
     - joel@beckmeyer.us
